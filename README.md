@@ -1,7 +1,7 @@
 # Geoffrey Sisco
 ## Android Debugging Specialist | Open Source Contributor
 Fixing real-world Android bugs from crash report to verified production fix.
-Contributor to [AntennaPod](https://github.com/AntennaPod/) and [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager/) with six merged production bug fixes across crash fixes, media playback, storage, permissions, lifecycle behavior, and UI state management.
+Contributor to [AntennaPod](https://github.com/AntennaPod/) and [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager/) with 11 merged pull requests spanning crash fixes, media playback, storage, permissions, lifecycle behavior, and UI state management.
 I specialize in reproducing difficult issues, isolating root causes, and delivering minimal, reliable fixes with low regression risk.
 
 📫 Contact: geoffrey.sisco.dev@gmail.com<br>
@@ -21,6 +21,10 @@ I specialize in reproducing difficult issues, isolating root causes, and deliver
 Merged fixes in production Android applications:
 
 ### AntennaPod
+* Fixed playback completion when fast-forwarding past episode end - ([#8592](https://github.com/AntennaPod/AntennaPod/pull/8592)) - merged
+* Centralized playback finalization to restore legacy playback behavior - ([#8560](https://github.com/AntennaPod/AntennaPod/pull/8560)) - merged
+* Fixed two queue swipe-action crashes - ([#8514](https://github.com/AntennaPod/AntennaPod/pull/8514)) - merged
+* Fixed a crash when tapping Share after leaving Backup & Restore - ([#8518](https://github.com/AntennaPod/AntennaPod/pull/8518)) - merged
 * Introduced magic-byte media format detection to replace brute-force parser dispatch ([#8416](https://github.com/AntennaPod/AntennaPod/pull/8416)) - merged
 * Fixed crash when choosing a data folder while Android reports an unavailable storage volume ([#8505](https://github.com/AntennaPod/AntennaPod/pull/8505)) - merged
 * Fixed Sleep Timer dialog crash caused by main-thread database access during playback-state retrieval ([#8366](https://github.com/AntennaPod/AntennaPod/pull/8366)) - merged
@@ -29,11 +33,11 @@ Merged fixes in production Android applications:
 * Fixed crash when opening Recent Files without storage permission ([#4569](https://github.com/TeamAmaze/AmazeFileManager/pull/4569)) - merged
 * Fixed storage permission browsing flow ([#4578](https://github.com/TeamAmaze/AmazeFileManager/pull/4578)) - merged
 * Fixed drawer category views not refreshing after file operations ([#4589](https://github.com/TeamAmaze/AmazeFileManager/pull/4589)) - merged
+* Fixed rename operations initiated from drawer views ([#4584](https://github.com/TeamAmaze/AmazeFileManager/pull/4584)) - merged
 
 #### Additional Amaze fixes currently under review include:
-- restoring search functionality in drawer category views ([#4586](https://github.com/TeamAmaze/AmazeFileManager/pull/4586))
-- correcting rename operations launched from drawer views ([#4584](https://github.com/TeamAmaze/AmazeFileManager/pull/4584))
-- fixing FAB visibility after returning Home from drawer views ([#4582](https://github.com/TeamAmaze/AmazeFileManager/pull/4582))
+- Restoring search functionality in drawer category views ([#4586](https://github.com/TeamAmaze/AmazeFileManager/pull/4586))
+- Fixing FAB visibility after returning Home from drawer views ([#4582](https://github.com/TeamAmaze/AmazeFileManager/pull/4582))
   
 ---
 
