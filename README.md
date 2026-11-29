@@ -1,7 +1,7 @@
 # Geoffrey Sisco
 ## Android Debugging Specialist | Open Source Contributor
 Fixing real-world Android bugs from crash report to verified production fix.
-Contributor to [AntennaPod](https://github.com/AntennaPod/) and [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager/) with 11 merged pull requests spanning crash fixes, media playback, storage, permissions, lifecycle behavior, and UI state management.
+Contributor to [AntennaPod](https://github.com/AntennaPod/) and [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager/) with 14 merged pull requests across AntennaPod and Amaze File Manager, spanning crash fixes, media playback, storage, permissions, lifecycle behavior, and UI state management.
 I specialize in reproducing difficult issues, isolating root causes, and delivering minimal, reliable fixes with low regression risk.
 
 📫 Contact: geoffrey.sisco.dev@gmail.com<br>
