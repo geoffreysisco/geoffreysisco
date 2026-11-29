@@ -34,11 +34,10 @@ Merged fixes in production Android applications:
 * Fixed storage permission browsing flow ([#4578](https://github.com/TeamAmaze/AmazeFileManager/pull/4578)) - merged
 * Fixed drawer category views not refreshing after file operations ([#4589](https://github.com/TeamAmaze/AmazeFileManager/pull/4589)) - merged
 * Fixed rename operations initiated from drawer views ([#4584](https://github.com/TeamAmaze/AmazeFileManager/pull/4584)) - merged
+* Fixed crash when rotating the modify bookmark dialog ([#4644](https://github.com/TeamAmaze/AmazeFileManager/pull/4644)) - merged
+* Fixed search functionality in drawer category views ([#4586](https://github.com/TeamAmaze/AmazeFileManager/pull/4586)) - merged
+* Fixed FAB visibility after returning Home from drawer views ([#4582](https://github.com/TeamAmaze/AmazeFileManager/pull/4582)) - merged
 
-#### Additional Amaze fixes currently under review include:
-- Restoring search functionality in drawer category views ([#4586](https://github.com/TeamAmaze/AmazeFileManager/pull/4586))
-- Fixing FAB visibility after returning Home from drawer views ([#4582](https://github.com/TeamAmaze/AmazeFileManager/pull/4582))
-  
 ---
 
 ## Areas of Focus
