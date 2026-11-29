@@ -21,10 +21,10 @@ I specialize in reproducing difficult issues, isolating root causes, and deliver
 Merged fixes in production Android applications:
 
 ### AntennaPod
-* Fixed playback completion when fast-forwarding past episode end - ([#8592](https://github.com/AntennaPod/AntennaPod/pull/8592)) - merged
-* Centralized playback finalization to restore legacy playback behavior - ([#8560](https://github.com/AntennaPod/AntennaPod/pull/8560)) - merged
-* Fixed two queue swipe-action crashes - ([#8514](https://github.com/AntennaPod/AntennaPod/pull/8514)) - merged
-* Fixed a crash when tapping Share after leaving Backup & Restore - ([#8518](https://github.com/AntennaPod/AntennaPod/pull/8518)) - merged
+* Fixed playback completion when fast-forwarding past episode end ([#8592](https://github.com/AntennaPod/AntennaPod/pull/8592)) - merged
+* Centralized playback finalization to restore legacy playback behavior ([#8560](https://github.com/AntennaPod/AntennaPod/pull/8560)) - merged
+* Fixed two queue swipe-action crashes ([#8514](https://github.com/AntennaPod/AntennaPod/pull/8514)) - merged
+* Fixed a crash when tapping Share after leaving Backup & Restore ([#8518](https://github.com/AntennaPod/AntennaPod/pull/8518)) - merged
 * Introduced magic-byte media format detection to replace brute-force parser dispatch ([#8416](https://github.com/AntennaPod/AntennaPod/pull/8416)) - merged
 * Fixed crash when choosing a data folder while Android reports an unavailable storage volume ([#8505](https://github.com/AntennaPod/AntennaPod/pull/8505)) - merged
 * Fixed Sleep Timer dialog crash caused by main-thread database access during playback-state retrieval ([#8366](https://github.com/AntennaPod/AntennaPod/pull/8366)) - merged
